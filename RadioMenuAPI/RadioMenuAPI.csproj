@@ -9,7 +9,7 @@
 
         <AssemblyName>RadioMenuAPI</AssemblyName>
         <RootNamespace>RadioMenuAPI</RootNamespace>
-        <Version>1.4.0</Version>
+        <Version>2.0.0-beta.1</Version>
         <Authors>MedveMarci</Authors>
         <Description>LabAPI plugin providing an API for creating interactive radio-based menus in SCP: Secret Laboratory.</Description>
         <PackageTags>scpsl labapi plugin radio menu</PackageTags>
@@ -45,15 +45,15 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Northwood.LabAPI" Version="1.1.7" PrivateAssets="none" />
         <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.3" PrivateAssets="all" IncludeAssets="runtime; build; native; contentfiles; analyzers; buildtransitive"/>
         <PackageReference Include="System.Net.Http" Version="4.3.4"/>
-        <PackageReference Include="System.Text.Json" Version="9.0.4" />
+        <PackageReference Include="System.Text.Json" Version="10.0.0" />
     </ItemGroup>
 
     <ItemGroup>
-        <Reference Include="Assembly-CSharp" HintPath="$(SL_REFERENCES)\Assembly-CSharp.dll" Publicize="true" Private="false" ExcludeAssets="all"/>
-        <Reference Include="Assembly-CSharp-firstpass" HintPath="$(SL_REFERENCES)\Assembly-CSharp-firstpass.dll" Private="false" ExcludeAssets="all"/>
+        <Reference Include="LabApi" HintPath="$(sl_references)\LabApi.dll" Private="false"/>
+        <Reference Include="Northwood.SCPSL" HintPath="$(SL_REFERENCES)\Northwood.SCPSL.dll" Publicize="true" Private="false" ExcludeAssets="all"/>
+        <Reference Include="DigitalDust" HintPath="$(SL_REFERENCES)\DigitalDust.dll" Private="false" ExcludeAssets="all"/>
         <Reference Include="Mirror" HintPath="$(SL_REFERENCES)\Mirror.dll" Private="false" ExcludeAssets="all"/>
         <Reference Include="CommandSystem.Core" HintPath="$(SL_REFERENCES)\CommandSystem.Core.dll" Private="false" ExcludeAssets="all"/>
         <Reference Include="UnityEngine.CoreModule" HintPath="$(SL_REFERENCES)\UnityEngine.CoreModule.dll" Private="false" ExcludeAssets="all"/>

@@ -1,5 +1,8 @@
 # Changelog
 
+## [2.0.0-beta.1]
+- Updated to 15.0 Public Beta
+
 ## [1.4.0]
 
 ### Added

@@ -1,3 +1,4 @@
+using InventorySystem.Items;
 using System;
 using LabApi.Features.Wrappers;
 using RadioMenuAPI.Events;
